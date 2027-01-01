@@ -13,5 +13,6 @@ A curated list of tools for makers
 - [Time trackers](./time-trackers.md)
 - [Video conference](./video-conference.md)
 - [Whiteboard](./whiteboard-tools.md)
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 You can also find tools in [Productivity Directory](https://productivity.directory/).
